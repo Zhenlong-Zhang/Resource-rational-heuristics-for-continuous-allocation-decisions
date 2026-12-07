@@ -127,6 +127,12 @@ simulation. Download the two content-checked inputs from the [public input folde
 The historical prefix has SHA-256 `926d3b69ba90d107a2ad1c2a8150f68b7e8e3c7cb06490342e1d38523ccd0f73`;
 the saved redraw summary has SHA-256 `06a3c0136ec0753bededce3297b0a29a4d626da110c6959920fea1c8707208ae`.
 
+The [high-price repeated-OLS notebook](notebooks/finite_tutoring/high_price_ols.ipynb)
+analyzes a different estimand: the distribution of the mean and sample SD of
+nine ten-root slope fits. It uses regenerated fixed-law needs or supplied
+endpoint records; neither input mode alone authenticates historical outcomes.
+Its conditional vertical CDF bound is not a confidence interval for a slope.
+
 ## Installation
 
 ```bash

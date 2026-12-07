@@ -55,6 +55,25 @@ the interval algebra and saved input bindings, not historical policy execution.
 The default checked-products route additionally requires original compatible
 source/checkpoint/independent-reader bindings.
 
+## High-Price Repeated OLS
+
+`reproduce_high_price_ols.py --replicates 2:1840 --output results/high_ols.json`
+regenerates fixed-law latent needs and analyzes nine ten-root OLS fits per
+repetition. It does not run policies. A regenerated dataset is not authenticated
+as the historical dataset merely because its seed and configuration match.
+Use `--endpoints FILE --endpoints-sha256 SHA256` instead to analyze a supplied
+ordered JSON array of endpoint records. Each record contains `replicateId`,
+`rootKey`, `ordinal` and an `endpoint` with matching `rootKey`, `initialBudget`,
+`remainingBudget`, `queryCount`, `latentLogical`, `latentDisplayed`, `nonTie`,
+`status`, `reason` and `higherNeedShare`. Order is repetition, schedule, main
+root; missing or duplicate coordinates are rejected. The caller must separately
+establish the data's origin and independent reception; the hash checks bytes
+only. Original endpoints are not distributed in this repository.
+
+Both inputs produce exact fits and empirical CDFs. The complete fixed-sample
+vertical CDF bound is conditional on the stated iid and non-adaptive selection
+assumptions and is not a slope interval. See the [notebook](../notebooks/finite_tutoring/high_price_ols.ipynb).
+
 ## Saved-Design Precision Planning
 
 `reproduce_canonical_laws.py --output results/canonical_laws` checks the fixed

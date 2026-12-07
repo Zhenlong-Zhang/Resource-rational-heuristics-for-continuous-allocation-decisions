@@ -11,6 +11,8 @@ or inference method is duplicated in notebook cells.
 - [Fixed-population projection](finite_tutoring/c5_projection.ipynb): source-calling
   C5 sampling, independent replay, conditional intervals and redraw; historical
   first-repetition data must be supplied externally.
+- [High-price repeated OLS](finite_tutoring/high_price_ols.ipynb): exact ten-point
+  schedule fits and empirical distributions from regenerated fixed-law C5 needs.
 
 Use `main` for the maintained reproduction workflows. Retained historical
 analyses are identified by their scientific scope and fixed source versions,
