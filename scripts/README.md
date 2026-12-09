@@ -72,6 +72,13 @@ binary64 environments fail rather than silently substituting an ideal law.
 It does not reconstruct historical observed events or estimate the ten-point
 OLS or schedule SD.
 
+`reproduce_high_price_zero.py --policy-directory PATH --output FILE` separately
+checks C1/C3 when all fresh high-price policies stop without asking at index 500.
+It requires positive gap variance in every schedule and verifies the zero
+population slope with independent finite-53-bit calculations. The full public
+policy source is required; the result is a fresh conditional calculation, not
+the historical source-bound witness certificate or ten-point OLS.
+
 ## High-Price Repeated OLS
 
 `reproduce_high_price_ols.py --replicates 2:1840 --output results/high_ols.json`
@@ -264,6 +271,32 @@ python scripts/reproduce_strategy_cards.py produce --full --output results/strat
 python scripts/reproduce_strategy_cards.py check --full --output results/strategy_cards
 python scripts/reproduce_strategy_cards.py aggregate --full --output results/strategy_cards
 ```
+
+After preparing the roots, the distinct fixed-A ask-once/lower and fixed-two
+certified-G partial calculations can be run separately:
+
+```bash
+python scripts/reproduce_ask_lower.py produce --inputs results/strategy_cards --output results/ask_lower
+python scripts/reproduce_ask_lower.py check --inputs results/strategy_cards --output results/ask_lower
+python scripts/reproduce_ask_each_g.py produce --inputs results/strategy_cards --output results/ask_each_g
+python scripts/reproduce_ask_each_g.py check --inputs results/strategy_cards --output results/ask_each_g
+```
+
+Both accept `--only C3:0:1` to select a prepared root, write separate per-root
+outputs, and reject changed input or runtime bindings. The fixed-two output
+retains unresolved probability and incurred controller costs: it is not a
+complete Q expectation or a claim of historical numerical identity. Its time
+coefficients are assumptions, not measured human durations.
+These two runners have no per-root locks; concurrent calls must select disjoint
+roots to avoid duplicate work.
+
+`reproduce_six_card_menu.py` combines E/G/H/L/Q and fixed-A ask-once/lower.
+Its `produce` and `check` phases accept the same `--inputs`, `--output`, and
+optional `--only` arguments. The `aggregate` phase requires the full 450-root
+roster and freshly rechecks every root; unresolved G or Q states prevent a
+ranking. Cost comparisons use the illustrative one-second unknown-operation
+member, and additional N costs are unmodeled. These new calculations do not
+claim bytewise identity with historical results.
 
 `--config configs/strategy_cards.json` is the default frozen recipe; `--node`
 selects the native display runtime. Replace `--full` with `--only C3:0:1,C5:0:1`

@@ -107,6 +107,11 @@ checks the entry and cannot reproduce the full summary. Each phase has immutable
 source/input bindings. See [CLI usage](../../scripts/README.md#fixed-design-strategy-cards)
 for disjoint-root parallelism and output files.
 
+The notebook also provides a separate fixed-A ask-once/lower calculation and
+an independently checked fixed-two G partial-contribution calculation. The
+latter retains unresolved mass and does not claim a complete Q expectation.
+Both use newly generated inputs and distinguish them from historical output.
+
 Fresh computation needs no cached private scores or reports. The first five
 cards retain payoff-support bounds, while adaptive intervals enclose numerical
 error, not sampling uncertainty. One adaptive path per root supplies no
