@@ -55,6 +55,23 @@ the interval algebra and saved input bindings, not historical policy execution.
 The default checked-products route additionally requires original compatible
 source/checkpoint/independent-reader bindings.
 
+## High-Price Population Projection
+
+First generate and independently check the full policy source with
+`reproduce_paper_figures.py produce --full` and `check --full`, as shown in
+the [notebook](../notebooks/finite_tutoring/high_price_population.ipynb).
+Use Python 3.10, NumPy 1.23.5 and Node.js 22.14.0. The policy directory must
+remain writable for independent checks. Full public regeneration of every
+historical input has not been established; a fingerprint mismatch fails closed.
+Then call `reproduce_high_price_population.py --policy-directory PATH --output FILE`.
+The fixed-action C2/C4 projection uses exact 53-bit strict-CDF masses, mixing
+ten root laws before conditioning on non-ties. It requires all nine schedules
+per condition and preserves unavailable ranks. Fingerprints check that regenerated
+CDFs and fixed decisions match the intended numerical member; incompatible
+binary64 environments fail rather than silently substituting an ideal law.
+It does not reconstruct historical observed events or estimate the ten-point
+OLS or schedule SD.
+
 ## High-Price Repeated OLS
 
 `reproduce_high_price_ols.py --replicates 2:1840 --output results/high_ols.json`

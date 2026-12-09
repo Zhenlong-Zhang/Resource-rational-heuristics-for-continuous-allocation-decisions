@@ -133,6 +133,10 @@ nine ten-root slope fits. It uses regenerated fixed-law needs or supplied
 endpoint records; neither input mode alone authenticates historical outcomes.
 Its conditional vertical CDF bound is not a confidence interval for a slope.
 
+The separate [high-price population projection](notebooks/finite_tutoring/high_price_population.ipynb)
+uses fixed C2/C4 decisions and a fingerprinted 53-bit finite law. It averages
+schedule population slopes, not ten-point OLS fits or their standard deviations.
+
 ## Installation
 
 ```bash
