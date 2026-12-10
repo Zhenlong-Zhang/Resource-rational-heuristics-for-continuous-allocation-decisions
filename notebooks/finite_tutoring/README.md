@@ -112,6 +112,11 @@ an independently checked fixed-two G partial-contribution calculation. The
 latter retains unresolved mass and does not claim a complete Q expectation.
 Both use newly generated inputs and distinguish them from historical output.
 
+The separate seven-strategy evidence cell performs a conditional reduction of
+a content-hashed external scientific summary. The historical input is not
+included or publicly downloadable here. This is not a replay of the underlying
+trajectories or a re-proof of the supplied continuous-outcome bounds.
+
 Fresh computation needs no cached private scores or reports. The first five
 cards retain payoff-support bounds, while adaptive intervals enclose numerical
 error, not sampling uncertainty. One adaptive path per root supplies no

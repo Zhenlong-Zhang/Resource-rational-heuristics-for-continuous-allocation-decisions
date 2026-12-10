@@ -302,10 +302,29 @@ disjoint.
 `reproduce_six_card_menu.py` combines E/G/H/L/Q and fixed-A ask-once/lower.
 Its `produce` and `check` phases accept the same `--inputs`, `--output`, and
 optional `--only` arguments. The `aggregate` phase requires the full 450-root
-roster and freshly rechecks every root; unresolved G or Q states prevent a
+roster and by default freshly rechecks every root; unresolved G or Q states prevent a
 ranking. Cost comparisons use the illustrative one-second unknown-operation
 member, and additional N costs are unmodeled. These new calculations do not
 claim bytewise identity with historical results.
+
+An explicit `aggregate --reuse-checked` option instead reuses content-bound
+root checks from a trusted output directory, without rerunning or authenticating
+the individual readers. It writes a separate `menu.trusted-checks.json` binding
+the check set and menu. Never treat checks from an untrusted source as verified.
+
+`reduce_seven_member_evidence.py` provides a separate conditional reduction of
+externally supplied scientific evidence, addressed by its SHA-256:
+
+```bash
+python scripts/reduce_seven_member_evidence.py --input path/to/evidence.json --sha256 EXPECTED_SHA256 --output results/seven_member_conditional.json
+```
+
+The required input is not distributed here and no public download is currently
+provided. This route checks arithmetic and input structure conditional on the
+supplied assertions; it does not authenticate upstream evidence, reconstruct
+historical trajectories, or re-prove the C3/C5 continuous-outcome bounds. For
+C3/C5 it uses only the supplied E-minus-A and N-minus-A bounds; other A
+comparisons remain unknown. Its stipulated operation costs are not human timings.
 
 `--config configs/strategy_cards.json` is the default frozen recipe; `--node`
 selects the native display runtime. Replace `--full` with `--only C3:0:1,C5:0:1`
