@@ -290,6 +290,15 @@ coefficients are assumptions, not measured human durations.
 These two runners have no per-root locks; concurrent calls must select disjoint
 roots to avoid duplicate work.
 
+`reproduce_adaptive_initial.py` provides a separate fresh initial-state
+check for prepared C1/C2/C4 roots. It runs no latent or report draws and checks
+source-binary64 decisions independently. The full aggregate needs all 270
+eligible roots and keeps asking, ties and numerical disagreements unresolved.
+The specified A time is a partial-event model, not full personal cost. This
+route does not reconstruct historical source64 records or C3/C5 multi-step
+certificates. As with the two runners above, concurrent selections must be
+disjoint.
+
 `reproduce_six_card_menu.py` combines E/G/H/L/Q and fixed-A ask-once/lower.
 Its `produce` and `check` phases accept the same `--inputs`, `--output`, and
 optional `--only` arguments. The `aggregate` phase requires the full 450-root
