@@ -12,9 +12,9 @@ or inference method is duplicated in notebook cells.
   C5 sampling, independent replay, conditional intervals and redraw; historical
   first-repetition data must be supplied externally.
 - [High-price repeated OLS](finite_tutoring/high_price_ols.ipynb): exact ten-point
-  schedule fits and empirical distributions from regenerated fixed-law C5 needs.
+  schedule fits, empirical distributions and saved-fit dispersion diagnostics.
 - [High-price population projections](finite_tutoring/high_price_population.ipynb):
-  exact C2/C4 fixed-action projections under the fingerprinted finite law.
+  exact C2/C4 fixed-action projections and C4 covariance decomposition.
 
 Use `main` for the maintained reproduction workflows. Retained historical
 analyses are identified by their scientific scope and fixed source versions,

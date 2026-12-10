@@ -72,6 +72,13 @@ binary64 environments fail rather than silently substituting an ideal law.
 It does not reconstruct historical observed events or estimate the ten-point
 OLS or schedule SD.
 
+`reproduce_high_price_covariance.py --policy-directory PATH --output FILE`
+adds the C4 within-root/between-root covariance and variance decomposition.
+The loader requires both C2 and C4 source inputs. The nine schedule-specific
+values are averaged equally, not pooled across 90 roots. The result describes
+the fixed model, not human behavior or causality; full historical upstream
+regeneration has not been verified.
+
 `reproduce_high_price_zero.py --policy-directory PATH --output FILE` separately
 checks C1/C3 when all fresh high-price policies stop without asking at index 500.
 It requires positive gap variance in every schedule and verifies the zero
@@ -97,6 +104,14 @@ only. Original endpoints are not distributed in this repository.
 Both inputs produce exact fits and empirical CDFs. The complete fixed-sample
 vertical CDF bound is conditional on the stated iid and non-adaptive selection
 assumptions and is not a slope interval. See the [notebook](../notebooks/finite_tutoring/high_price_ols.ipynb).
+
+`reproduce_high_price_variance.py --fits FILE --fits-sha256 SHA256 --output FILE`
+decomposes the saved nine-schedule fit vectors without sampling or refitting.
+The default expects repetitions 2:1840; use `--replicates` for a smaller
+contiguous roster. Input SHA-256 binds bytes, not their scientific origin.
+Deterministic outward arithmetic bounds are not confidence intervals, and the
+iid components require the stated conditional assumptions. Fresh fixed-seed
+fits are not automatically the accepted historical fits.
 
 ## Saved-Design Precision Planning
 
