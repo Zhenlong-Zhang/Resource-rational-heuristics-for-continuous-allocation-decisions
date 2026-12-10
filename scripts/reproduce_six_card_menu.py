@@ -16,7 +16,11 @@ def main():
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--only', help='Comma-separated prepared roots, e.g. C3:0:1')
     parser.add_argument('--node', default='node')
+    parser.add_argument('--reuse-checked', action='store_true',
+                        help='For aggregation, reuse trusted hash-bound root checks instead of rerunning readers')
     args = parser.parse_args()
+    if args.reuse_checked and args.phase != 'aggregate':
+        parser.error('--reuse-checked is only valid for aggregation')
     for variable in ('OPENBLAS_NUM_THREADS', 'MKL_NUM_THREADS', 'OMP_NUM_THREADS'):
         os.environ[variable] = '1'
     sys.path.insert(0, str(ROOT))
@@ -37,7 +41,7 @@ def main():
         if args.phase == 'aggregate' and (args.only or len(indexed) != 450):
             raise ValueError('A menu comparison requires all 450 prepared roots')
         args.output.mkdir(parents=True, exist_ok=True)
-        rows, unavailable = [], []
+        rows, unavailable, check_digests = [], [], []
         for key in selected:
             root = indexed[key]
             path = args.output / (key.replace(':', '_') + '.json')
@@ -51,7 +55,13 @@ def main():
                 raise ValueError('Output does not match prepared root')
             if args.phase == 'produce':
                 continue
-            evidence = six_card_root.verify(root, doc['row'])
+            if args.reuse_checked:
+                if doc['row'].get('id') != root['id']:
+                    raise ValueError('Root identity differs')
+                evidence = {'status': 'PASS_CONDITIONAL_ROOT', 'rootStatus': doc['row'].get('status'),
+                            'scope': 'caller-bound root; not historical parity'}
+            else:
+                evidence = six_card_root.verify(root, doc['row'])
             if args.phase == 'check' and not check.exists():
                 publish(check, {'schema': 'six-card-root-check-v1',
                                 'outputSHA256': inputs.digest(doc), 'evidence': evidence})
@@ -60,6 +70,8 @@ def main():
                     receipt.get('outputSHA256') != inputs.digest(doc) or
                     receipt.get('evidence') != evidence):
                 raise ValueError('Missing or mismatched independent check')
+            if args.reuse_checked:
+                check_digests.append([key, inputs.digest(receipt)])
             if doc['row']['status'] != 'CHECKED_CONDITIONAL_ROOT':
                 unavailable.append(key)
             else:
@@ -78,7 +90,18 @@ def main():
                     raise ValueError('Existing menu differs from checked result')
             else:
                 publish(destination, output)
-            return {'phase': 'aggregate', 'status': evidence['status'], 'roots': len(selected)}
+            if args.reuse_checked:
+                provenance = {'schema': 'six-menu-trusted-checks-v1', 'menuSHA256': inputs.digest(output),
+                              'checksSHA256': inputs.digest(check_digests),
+                              'scope': 'checks reused from trusted output; reader not rerun or authenticated'}
+                provenance_path = args.output / 'menu.trusted-checks.json'
+                if provenance_path.exists():
+                    if json.loads(provenance_path.read_text(encoding='utf-8')) != provenance:
+                        raise ValueError('Existing trusted-check provenance differs')
+                else:
+                    publish(provenance_path, provenance)
+            return {'phase': 'aggregate', 'status': evidence['status'], 'roots': len(selected),
+                    'rootCheckMode': 'trusted_saved_checks' if args.reuse_checked else 'readers_rerun'}
         return {'phase': args.phase, 'roots': len(selected), 'unresolved': unavailable}
 
 
