@@ -162,6 +162,21 @@ It keeps the original N workflow separate and does not authenticate arbitrary
 saved receipts or claim historical equivalence. A false strict-comparison flag
 means the interval does not certify superiority, not that inferiority is proven.
 
+The ideal F3 route asks alternating displayed recipients three times and then
+applies G. The finite repeated-report law assumes one fixed latent per recipient
+and conditional independence of that recipient's reports. Two fair orders and
+100 first-report shards per order are required for a complete root; an incomplete
+roster is not ranked. Conditional ideal success is not the actual shared-event
+success distribution: without an independently certified failure bound below one,
+the actual-source GPA remains at legal full support and its time upper is unknown.
+The one-second symbolic grant is illustrative, not measured human timing. Native
+display wrappers share their engine. A durable producer prefix can resume at the
+reader, while an interruption before the producer summary is durable requires
+that shard to be rerun; reducing assumes no external, non-protocol writer changes
+the output directory. Validation covers synthetic arithmetic, recovery and one
+real-root display pair; a complete shard and 200-shard run have not been executed
+for this public route. No F3 historical byte-parity or full 90-root result is implied.
+
 The changed-prior screen constructs four C2/C3 variants from the 450 prepared
 original roots, keeping physical order and budget while changing the declared
 prior parameters and applying the 20-assessment instrument cap. Its separate
