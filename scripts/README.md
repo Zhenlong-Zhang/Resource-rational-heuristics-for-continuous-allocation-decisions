@@ -914,3 +914,19 @@ self-contained browser preview from the published fixed recipe and display
 configuration. It writes HTML, resolved input and a source/input/output-bound
 manifest without numerical policy calculations, generated golden fixtures or
 platform adapters. See [the preview guide](../src/tutoring_task/README.md).
+
+## First-Displayed Strategy
+
+`reproduce_first_shown.py produce/check` evaluates the ask-once rule for the
+first displayed recipient using prepared strategy-card inputs. Its independent
+check and output bind the input and the producer and reader source identities.
+This is a fresh ideal-law evaluation, not an automatic replay of historical
+trajectories. The [strategy notebook](../notebooks/finite_tutoring/strategy_card_comparison.ipynb)
+shows the input and output arguments.
+
+## Synthetic Hypothesis Power
+
+The [synthetic power notebook](../notebooks/statistical_methods/synthetic_hypothesis_power.ipynb)
+provides the separate global and five-target simulations and their aggregation.
+They are illustrative scenarios, not participant data or a guarantee of power
+in a human study. Output files are generated outside version control.

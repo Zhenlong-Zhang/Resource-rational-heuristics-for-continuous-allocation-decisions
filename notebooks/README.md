@@ -15,6 +15,8 @@ or inference method is duplicated in notebook cells.
   schedule fits, empirical distributions and saved-fit dispersion diagnostics.
 - [High-price population projections](finite_tutoring/high_price_population.ipynb):
   exact C2/C4 fixed-action projections and C4 covariance decomposition.
+- [Synthetic hypothesis power](statistical_methods/synthetic_hypothesis_power.ipynb):
+  illustrative three-claim and five-target simulations, not participant data.
 
 Use `main` for the maintained reproduction workflows. Retained historical
 analyses are identified by their scientific scope and fixed source versions,
