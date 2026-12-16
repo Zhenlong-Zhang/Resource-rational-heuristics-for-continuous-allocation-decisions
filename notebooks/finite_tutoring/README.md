@@ -176,6 +176,22 @@ that shard to be rerun; reducing assumes no external, non-protocol writer change
 the output directory. Validation covers synthetic arithmetic, recovery and one
 real-root display pair; a complete shard and 200-shard run have not been executed
 for this public route. No F3 historical byte-parity or full 90-root result is implied.
+F3 checkpoints bind the complete `src` tree. Checkpoints created with commit
+`c725cb3` must be resumed with that checkout rather than mixed with newer source.
+
+The same notebook separately exposes ideal F1 and the four/five-question
+perfect-information relaxations for C3/0/1. F1 fairly chooses either physical
+recipient, asks once and applies G; it is not the fixed-A or first-displayed
+ask-lower rule. Its complete root needs 200 checked events and retains the same
+shared-failure and unknown-time boundaries. The other two calculations maximize
+realized utility on the full 1,001-point allocation grid after four or five
+fees; they are upper relaxations, not F4/F5 policy values or human observations.
+Small checks covered one F1 event and one synthetic latent pair at each PI
+budget; the complete fresh F1 and PI computations have not been rerun here.
+The conditional one-root comparison rechecks the aligned fresh inputs before
+reporting F1 versus Q, F1 versus F3, Q versus F3, and each information
+relaxation versus Q at zero personal-time price. It does not compare actual
+shared-failure outcomes.
 
 The changed-prior screen constructs four C2/C3 variants from the 450 prepared
 original roots, keeping physical order and budget while changing the declared
