@@ -93,8 +93,9 @@ summary files and labels its output historical, without creating a policy seal.
 ## Folded Need-Gap Analysis
 
 [folded_gap_analysis.ipynb](folded_gap_analysis.ipynb) conditionally refits
-and plots all 30 condition-price cells from externally supplied trial endpoints.
-It does not generate them or authenticate their scientific provenance; the
+and plots all 30 condition-price cells from supplied trial endpoints or the
+separate fresh-generation route described below. The supplied-input route does
+not authenticate the endpoints' scientific provenance; the
 user must obtain and verify the input separately. The content hash binds bytes,
 not the historical policy, source or numerical epoch. In particular the two
 saved C5 prices and four newly generated prices use different cohorts. The
@@ -109,6 +110,21 @@ positive integer millihour `initialBudget`, `nonTie`, `status`, `reason`, and
 Use `complete`/null reason for non-ties and `exact_tie`/`equal_true_needs` for
 ties. The dataset must preserve display order and actual input provenance;
 this conditional endpoint interface does not replace source-level validation.
+
+The optional fresh generator covers C5 at 0.01 under the public fixed 53-bit
+latent law and first-displayed rule, and C1/C3 at 0.01 under prepared root priors
+and a fixed equal split. Those two are fixed-action proxies, not adaptive
+discoveries. C1/C2/C4 at other prices and C2/C4 at 0.01 recompute current-source
+initial stops and refuse roots that ask or stop randomly. Each emits nine checked
+100-input schedules as a fragment. C3/C5 lower-price paid search has a separate
+per-schedule resumable runner using the current public policy; C5 at 0.001 is
+not the historical saved policy. Its producer and reader share specified
+finite-task and utility kernels, and unavailable zero-budget endpoints are
+refused rather than imputed. The assembly step requires all 30 fragments and
+keeps their numerical members distinct. Fresh domains do not reconstruct saved
+historical cohorts, and distinct keys do not establish independence. The fresh
+route has been checked with synthetic fragments and a limited real-root example;
+the complete 30-cell fresh workflow has not been run end to end.
 
 ## Fixed-Design Strategy Cards
 
