@@ -930,3 +930,13 @@ The [synthetic power notebook](../notebooks/statistical_methods/synthetic_hypoth
 provides the separate global and five-target simulations and their aggregation.
 They are illustrative scenarios, not participant data or a guarantee of power
 in a human study. Output files are generated outside version control.
+
+## Conditional Need-Gap Folds
+
+`reduce_figure4_trials.py` checks a content-hashed supplied endpoint dataset,
+fits the 30 cells with independent exact-arithmetic readers, and writes an
+ignored output. It does not generate trial endpoints or authenticate their
+historical origin. The [fold notebook](../notebooks/finite_tutoring/folded_gap_analysis.ipynb)
+describes the supplied-input limitation and plotting interpretation; its
+[input schema](../notebooks/finite_tutoring/README.md#folded-need-gap-analysis)
+specifies the required fields.

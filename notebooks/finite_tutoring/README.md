@@ -72,7 +72,8 @@ The notebook pins both SHA-256 hashes before use.
 
 ## Paper Figures
 
-[paper_figures.ipynb](paper_figures.ipynb) reproduces the four paper figures with
+[paper_figures.ipynb](paper_figures.ipynb) reproduces the original ten-input
+figure workflow, not the later 100-attempt folded analysis, with
 one shared entry: framework, four-benchmark allocation matrix, realized utility
 and initial search, and true-need coefficients with fixed-schedule sample SDs.
 It generates original inputs and independently checked six-price outcomes from
@@ -88,6 +89,26 @@ terminal routines and questions by display slot/logical recipient from checked
 state/events. They do not interpret nearest-benchmark stars as executed routines.
 An optional `redraw-original` route requires the exact two external original
 summary files and labels its output historical, without creating a policy seal.
+
+## Folded Need-Gap Analysis
+
+[folded_gap_analysis.ipynb](folded_gap_analysis.ipynb) conditionally refits
+and plots all 30 condition-price cells from externally supplied trial endpoints.
+It does not generate them or authenticate their scientific provenance; the
+user must obtain and verify the input separately. The content hash binds bytes,
+not the historical policy, source or numerical epoch. In particular the two
+saved C5 prices and four newly generated prices use different cohorts. The
+notebook defaults to no computation and retains exact rational fit summaries.
+
+The JSON input schema `figure4-trial-rows-v1` contains `cells`, each with
+`condition`, `price`, `epoch`, and nine `schedules`. Each schedule has `variant`,
+`block`, explicit `replicates`, and 100 `rows`. Rows carry the same condition,
+price and epoch plus `variant`, `main`, `replicateId`, `latentDisplayed`,
+positive integer millihour `initialBudget`, `nonTie`, `status`, `reason`, and
+`higherNeedShare` as a reduced numerator/denominator string pair for non-ties.
+Use `complete`/null reason for non-ties and `exact_tie`/`equal_true_needs` for
+ties. The dataset must preserve display order and actual input provenance;
+this conditional endpoint interface does not replace source-level validation.
 
 ## Fixed-Design Strategy Cards
 
