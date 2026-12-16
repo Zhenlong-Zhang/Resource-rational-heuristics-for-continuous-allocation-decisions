@@ -154,6 +154,14 @@ a content-hashed external scientific summary. The historical input is not
 included or publicly downloadable here. This is not a replay of the underlying
 trajectories or a re-proof of the supplied continuous-outcome bounds.
 
+The separate first-displayed six-card menu replaces fixed-A N with F after
+independently checking every root of both source calculations. It requires the
+complete 450-root roster, refuses unresolved branches, and reports strict
+comparisons at 0, 0.0001 and 0.001 together with sufficient price regions.
+It keeps the original N workflow separate and does not authenticate arbitrary
+saved receipts or claim historical equivalence. A false strict-comparison flag
+means the interval does not certify superiority, not that inferiority is proven.
+
 Fresh computation needs no cached private scores or reports. The first five
 cards retain payoff-support bounds, while adaptive intervals enclose numerical
 error, not sampling uncertainty. One adaptive path per root supplies no
