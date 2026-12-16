@@ -15,6 +15,9 @@ Generated simulation outputs belong under `results/` and are not source-controll
 
 ## Finite Tutoring Settings
 
+- `perturbed_tutoring_conditions.json`: four fixed C2/C3 prior perturbations
+  for a fresh 90-root-per-variant screen, not a holdout or historical output.
+
 - `paper_figures.json`: frozen six-price ordering, four-figure layout and metric
   definitions for the source-to-paper reproduction entry. It is a plotting recipe,
   not a substitute numerical model or a file of accepted results.

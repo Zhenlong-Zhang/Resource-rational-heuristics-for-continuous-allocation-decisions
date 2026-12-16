@@ -162,6 +162,15 @@ It keeps the original N workflow separate and does not authenticate arbitrary
 saved receipts or claim historical equivalence. A false strict-comparison flag
 means the interval does not certify superiority, not that inferiority is proven.
 
+The changed-prior screen constructs four C2/C3 variants from the 450 prepared
+original roots, keeping physical order and budget while changing the declared
+prior parameters and applying the 20-assessment instrument cap. Its separate
+root outputs and independent readers feed eight conditional baseline/changed
+comparisons. Missing or unresolved roots leave the affected comparisons unknown;
+the screen is not an independent holdout. Newly generated values are not the
+previously accepted historical result bytes. Small source and aggregation
+checks do not establish a complete fresh 360-root/Q run or historical parity.
+
 Fresh computation needs no cached private scores or reports. The first five
 cards retain payoff-support bounds, while adaptive intervals enclose numerical
 error, not sampling uncertainty. One adaptive path per root supplies no

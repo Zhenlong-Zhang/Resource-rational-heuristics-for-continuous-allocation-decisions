@@ -1,0 +1,11 @@
+{
+  "schema": "perturbed-tutoring-conditions-v1",
+  "variants": {
+    "C2-gap": {"condition": "C2", "centres": [40, 80], "spreads": [2, 2]},
+    "C3-gap": {"condition": "C3", "centres": [45, 75], "spreads": [18, 18]},
+    "C3-wide": {"condition": "C3", "centres": [50, 70], "spreads": [24, 24]},
+    "C3-both": {"condition": "C3", "centres": [45, 75], "spreads": [24, 24]}
+  },
+  "assessment_cap": 20,
+  "scope": "fixed-design screen; not an independent holdout or historical replay"
+}
