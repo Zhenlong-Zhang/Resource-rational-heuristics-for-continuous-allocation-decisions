@@ -202,6 +202,16 @@ the screen is not an independent holdout. Newly generated values are not the
 previously accepted historical result bytes. Small source and aggregation
 checks do not establish a complete fresh 360-root/Q run or historical parity.
 
+The parameter-grid screen uses 35 fixed C2/C3 settings and all 150 paired
+designs. It keeps known time separate from symbolic operation counts and can
+evaluate the declared 0.5, 1 and 2 second members independently. These three
+points do not establish robustness over the entire duration interval. Its
+price-domain and ranking results are conditional sufficient bounds, not a
+global optimum or measured human timing; non-certified assignments remain
+unknown. The exact rational 0.001 endpoint is distinct from binary64 0.001.
+Any F3 checkpoints created at `7b075f0` bind that full source tree and should
+be resumed with that checkout, not mixed with a newer checkout.
+
 Fresh computation needs no cached private scores or reports. The first five
 cards retain payoff-support bounds, while adaptive intervals enclose numerical
 error, not sampling uncertainty. One adaptive path per root supplies no

@@ -1,0 +1,14 @@
+{
+  "schema": "finite-tutoring-optimization-grid-v1",
+  "c2_gaps": [30, 40, 50, 60, 70],
+  "c2_spread": 2,
+  "c3_gaps": [10, 20, 30, 40, 50, 60],
+  "c3_spreads": [12, 18, 24, 30, 36],
+  "centre": 60,
+  "assessment_cap": 20,
+  "price_units": "combined GPA per personal second",
+  "engineering_bands": [["1/10000", "1/1000"], ["1/2000", "1/500"]],
+  "stress_band": ["0", "1/100"],
+  "symbolic_seconds": ["1/2", "1", "2"],
+  "scope": "fixed-design screen; no measured human time or independent holdout"
+}

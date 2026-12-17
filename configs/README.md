@@ -15,6 +15,9 @@ Generated simulation outputs belong under `results/` and are not source-controll
 
 ## Finite Tutoring Settings
 
+- `optimization_grid.json`: 35 fixed C2/C3 parameter settings, two exact-rational
+  engineering bands and three illustrative shared-duration members.
+
 - `perturbed_tutoring_conditions.json`: four fixed C2/C3 prior perturbations
   for a fresh 90-root-per-variant screen, not a holdout or historical output.
 
