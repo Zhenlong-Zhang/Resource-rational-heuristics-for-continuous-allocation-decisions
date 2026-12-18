@@ -414,3 +414,11 @@ this route. `scripts/plot_conditional_controls.py` draws the resulting local
 JSON without uploading it; its plotting coordinates are approximate and exact
 endpoint openness remains in the JSON. These are conditional certificates,
 not human timing, historical actor replay or a global optimum.
+
+The separate cohort entry accepts a caller-supplied scientific bundle and a
+separately hashed complete roster. Its guarantee tiers and representative are
+conditional on that roster and on externally authenticated sources and costs;
+matching hashes do not independently authenticate either. It was checked
+against 16 received source-defined design pairs, where the report-width-2
+candidate was the representative of a tied guarantee. This does not reproduce
+unresolved alternatives, historical simulations, or a global optimum.
