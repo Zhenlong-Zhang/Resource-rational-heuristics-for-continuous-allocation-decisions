@@ -1,0 +1,6 @@
+{
+  "schema": "tutoring-design-grid-v1",
+  "C2": {"gap": [30, 40, 50, 60, 70], "prior": [1, 2, 3, 4], "report": [4, 6, 8, 12], "fee": [0.5, 1.2, 2], "budget": [125, 135, 145, 150, 160, 170]},
+  "C3": {"gap": [40, 50, 60, 70], "prior": [12, 18, 24, 30], "report": [1, 2, 3, 4, 6, 8, 12], "fee": [0.1, 0.25, 0.5, 1, 1.5], "budget": [125, 135, 145, 155, 170, 185]},
+  "scope": "fixed capped design candidates; no claims of accepted score or human behavior"
+}
