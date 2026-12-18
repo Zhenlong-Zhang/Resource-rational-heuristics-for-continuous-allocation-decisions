@@ -422,3 +422,10 @@ matching hashes do not independently authenticate either. It was checked
 against 16 received source-defined design pairs, where the report-width-2
 candidate was the representative of a tied guarantee. This does not reproduce
 unresolved alternatives, historical simulations, or a global optimum.
+
+For varying both environments, the pair-cohort entry uses a complete
+caller-supplied, separately hashed roster and explicit `C2|...||C3|...`
+identities. It retains the earlier single-C3 entry separately. The pair reader
+checks strict comparisons and conditional guarantee rankings under both tariff
+modes. Its actual-data check covered 32 source-defined pairs; scientific source
+authentication, omitted costs, and unprocessed alternatives remain separate.
