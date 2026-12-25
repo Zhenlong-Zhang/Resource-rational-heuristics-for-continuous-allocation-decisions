@@ -401,6 +401,18 @@ tutoring interface, six-card questionnaire and Other text response from public
 source/configuration. It performs no policy simulations. Browser recovery and
 export are software checks, not formal study deployment or human findings.
 
+## Finite-Deadline Sessions
+
+The strategy-card notebook provides a conditional finite-deadline entry. Supply
+a JSON file describing the complete finite joint reward-duration distributions,
+session ticks, costs, contexts, sequence and stationary weights, together with
+its SHA-256. The entry compares exact finite-deadline and long-run renewal
+outcomes with a separate arithmetic reader. The hash binds bytes, not scientific
+provenance. Historical session distributions are not included, and this entry
+does not recreate their source trajectory, establish human timing, or validate
+the task's adoption. The implementation and CLI require the project dependencies,
+including NumPy; the notebook's run flag is off by default.
+
 ## Conditional Control Certificates
 
 The strategy-card notebook can reduce an externally supplied, content-hashed
